@@ -1,0 +1,6 @@
+# Repo-only files — never apply to $HOME
+README.md
+CLAUDE.md
+LICENSE
+.gitignore
+setup/

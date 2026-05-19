@@ -1,0 +1,13 @@
+# Source Omakub bash defaults if installed
+[ -f "$HOME/.local/share/omakub/defaults/bash/rc" ] && \
+    source "$HOME/.local/share/omakub/defaults/bash/rc"
+
+# Editor used by CLI
+export EDITOR="nvim"
+export SUDO_EDITOR="$EDITOR"
+
+# Rust toolchain (cargo)
+[ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
+
+# Personal aliases
+[ -f "$HOME/.bash_aliases" ] && . "$HOME/.bash_aliases"

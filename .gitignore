@@ -1,0 +1,8 @@
+.DS_Store
+*.swp
+*.swo
+*~
+
+# chezmoi state / local overrides
+.chezmoistate.boltdb
+.chezmoi.toml

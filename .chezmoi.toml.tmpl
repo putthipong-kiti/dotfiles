@@ -1,0 +1,11 @@
+{{- /* Prompts asked once at `chezmoi init`. Stored in ~/.config/chezmoi/chezmoi.toml */ -}}
+{{- $name  := promptStringOnce . "name"  "Your full name (for git)" "Putthipong Kitisriworaphan" -}}
+{{- $email := promptStringOnce . "email" "Your email (for git)"     "putthipong.kiti@gmail.com" -}}
+
+[data]
+    name  = {{ $name  | quote }}
+    email = {{ $email | quote }}
+
+[diff]
+    command = "delta"
+    args    = ["--paging=never"]

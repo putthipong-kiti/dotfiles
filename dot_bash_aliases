@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+# Sourced from ~/.bashrc
+
+# --- navigation ---
+# cd to git repo root (or stay put if not in a repo)
+alias cdd='cd "$(git rev-parse --show-toplevel 2>/dev/null || echo .)"'
+alias la='ls -a'
+alias ll='ls -lh'
+
+# --- claude code ---
+alias c='claude'
+alias cc='claude --continue'
+alias cr='claude --resume'
+
+# --- chezmoi ---
+alias cm='chezmoi'
+alias cme='chezmoi edit --apply'
+alias cma='chezmoi add'
+alias cmd='chezmoi diff'
+alias cmm='chezmoi merge'
+alias cmu='chezmoi update'
+
+# --- git ---
+alias lg='lazygit'
+
+# --- python / node tooling ---
+alias u='uv'
+alias ur='uv run'
+
+# --- apt ---
+alias ai='sudo apt update && sudo apt install'
+alias au='sudo apt update && sudo apt upgrade'
+
+# --- terminal multiplexer ---
+alias zj='zellij'
+alias zja='zellij attach'
+
+# retry the last command until it succeeds
+alias trytilsuccess='while [ $? -ne 0 ]; do eval "$(history -p !!)"; done'
